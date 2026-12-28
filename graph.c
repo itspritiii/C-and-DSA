@@ -24,7 +24,6 @@ void inputMatrix(int graph[SIZE][SIZE]) {
 void printMatrix(int graph[SIZE][SIZE]) {
     int i, j;
     printf("\nAdjacency Matrix:\n");
-    printf("    0  1  2  3\n");
     printf("   ------------\n");
     for (i = 0; i < SIZE; i++) {
         printf("%d | ", i);
@@ -33,7 +32,7 @@ void printMatrix(int graph[SIZE][SIZE]) {
         }
         printf("\n");
     }
-}
+}                                                                                           
 
 void buildAdjacencyList(int graph[SIZE][SIZE], int adjList[SIZE][MAX], int count[SIZE]) {
     int i, j;

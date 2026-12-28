@@ -104,3 +104,10 @@
 /symmat.c
 /text.txt
 /transpose.c
+# Allow all C source programs
+!*.c
+
+# Ignore compiled files
+*.exe
+*.o
+*.out
